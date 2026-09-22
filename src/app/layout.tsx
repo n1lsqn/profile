@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Zen_Maru_Gothic } from 'next/font/google'
+import { Zen_Maru_Gothic } from "next/font/google";
 
-const font = Zen_Maru_Gothic({
-  weight: "400",
-  subsets: ['latin']
-})
+const zenMaru = Zen_Maru_Gothic({
+  weight: ["400", "500", "700"],
+  subsets: ["latin"],
+  variable: "--font-zen-maru",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "にる / n1lsqn",
@@ -17,11 +19,11 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-	return (
-		<html lang='en'>
-			<body className={`${font.className} antialiased`}>
-				{children}
-			</body>
-		</html>
-	);
+  return (
+    <html lang="ja">
+      <body className={`${zenMaru.variable} antialiased`}>
+        {children}
+      </body>
+    </html>
+  );
 }

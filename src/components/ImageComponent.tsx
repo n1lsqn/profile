@@ -1,19 +1,25 @@
-import Image from 'next/image';
+import Image from "next/image";
 
 type Props = {
   src: string;
   alt: string;
-}
+};
 
-export const ImageComponent: React.FC<Props> = ({ ...props }) => {
+export const ImageComponent: React.FC<Props> = ({
+  src,
+  alt,
+}) => {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column' }}>
+    <div className="flex flex-col">
       <Image
-        alt={props.alt}
-        src={props.src}
+        alt={alt}
+        src={src}
         sizes="100vw"
-        style={{ width: '100%', height: 'auto' }}
+        style={{
+          width: "100%",
+          height: "auto",
+        }}
       />
     </div>
-  )
-}
+  );
+};

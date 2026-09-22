@@ -2,29 +2,79 @@
 @tailwind components;
 @tailwind utilities;
 
+/* =========================
+   Light Theme
+   ========================= */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Base */
+  --background: #f6f8fc;
+  --surface: #fcfdff;
+
+  /* Text */
+  --foreground: #505b6c;
+  --muted: #747e8f;
+
+  /* Blue */
+  --primary: #527fbd;
+  --primary-hover: #3f6ca8;
+  --primary-soft: #edf3fb;
+
+  /* Accent */
+  --accent: #b8d83d;
+
+  /* UI */
+  --border: #dfe6ef;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  /* Base */
+  --background: #090e18;
+  --surface: #0e1624;
+
+  /* Text */
+  --foreground: #e8edf5;
+  --muted: #8490a2;
+
+  /* Blue */
+  --primary: #78a9e6;
+  --primary-hover: #91baf0;
+  --primary-soft: #14233a;
+
+  /* Accent */
+  --accent: #c7e34a;
+
+  /* UI */
+  --border: #243247;
+}
+
+/* =========================
+   Global
+   ========================= */
+
+html {
+  font-family: var(--font-zen-maru), sans-serif;
 }
 
 body {
+  margin: 0;
+
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+
+  font-family: var(--font-zen-maru), sans-serif;
 }
+
+/* =========================
+   Animations
+   ========================= */
 
 @keyframes fadeInUp {
   from {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);

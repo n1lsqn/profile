@@ -23,6 +23,9 @@ export function RightSide() {
       <section aria-labelledby="works-title">
         <h2 id="works-title" className={heading}>制作</h2>
         <a href="https://nogiwa.booth.pm/" className={`${link} text-sm`} target="_blank" rel="noopener noreferrer">NOWA_shop <span aria-hidden="true">↗</span></a>
+        <p className="mt-3">
+          <a href="https://vpm.n1l.dev/" className={`${link} text-sm`} target="_blank" rel="noopener noreferrer">VPMリポジトリ <span aria-hidden="true">↗</span></a>
+        </p>
       </section>
       <section aria-labelledby="contact-title" className="border-t border-border pt-6">
         <h2 id="contact-title" className={heading}>連絡先</h2>

@@ -39,10 +39,7 @@ export function LeftSide({ theme, toggleTheme }: LeftSideProps) {
 
   return (
     <aside>
-      <div className="relative aspect-[3/2] overflow-hidden">
-        <Image src="/assets/banner.webp" alt="青い空と水辺の風景" fill className="object-cover" sizes="(min-width: 768px) 260px, 100vw" priority />
-      </div>
-      <div className="mt-5 flex items-center gap-4">
+      <div className="flex items-center gap-4">
         <Image src="/assets/n1lsqn_logo_zn.webp" alt="にるのアバター" width={72} height={72} className="rounded-full" priority />
         <div>
           <h1 className="text-2xl font-bold">にる</h1>

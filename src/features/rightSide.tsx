@@ -9,11 +9,8 @@ export function RightSide() {
 
   return (
     <div className="space-y-8 md:pt-1">
-      <section aria-label="VRChatのアバター">
-        <p className="text-sm leading-8">
-          アバターは <a href="https://nanka-tsukurouyo.booth.pm/items/5787485" className={link} target="_blank" rel="noopener noreferrer">むんきちゃん</a> と <a href="https://booth.pm/ja/items/7543853" className={link} target="_blank" rel="noopener noreferrer">ししゅかちゃん</a> を使っています！！かわいいね🍩
-        </p>
-        <p className="mt-4 border-l-2 border-border pl-3 font-mono text-xs leading-6 text-muted">
+      <section aria-label="VRChatの活動履歴">
+        <p className="border-l-2 border-border pl-3 font-mono text-xs leading-6 text-muted">
           2024/9/11 Join, /13 NewUser, /19 User, 10/7 KnownUser, 11/2 TrustedUser
         </p>
       </section>
